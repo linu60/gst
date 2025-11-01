@@ -1,0 +1,14 @@
+<?php
+
+namespace App\Livewire;
+
+use Livewire\Component;
+
+class Registration extends Component
+{
+    public function render()
+    {
+         return view('livewire.REGISTRATION.registration')
+            ->layout('components.layouts.app');
+    }
+}
